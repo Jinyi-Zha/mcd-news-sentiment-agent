@@ -1,9 +1,9 @@
 # MCD News & Sentiment Agent — Run Summary
 
 Project name: MCD News & Sentiment Agent
-Run type: eu_open
-Run time: 2026-11-30 19:52 GMT
-Overall status: Success
+Run type: us_open
+Run time: 2026-12-01 04:02 GMT
+Overall status: Warning
 
 ## Pipeline Stages
 - pull_yahoo
@@ -18,17 +18,17 @@ Overall status: Success
 - email_dry_run
 
 ## Pipeline Outputs
-- Briefing: outputs/eu_open_briefing.md
-- Archive briefing: outputs/archive/2026-11-30/eu_open_briefing_2026-11-30_1952.md
-- Email preview: outputs/email_preview/eu_open_email.md
+- Briefing: outputs/us_open_briefing.md
+- Archive briefing: outputs/archive/2026-12-01/us_open_briefing_2026-12-01_0402.md
+- Email preview: outputs/email_preview/us_open_email.md
 - Run summary: outputs/run_summary.md
-- Archive run summary: outputs/archive/2026-11-30/run_summary_eu_open_2026-11-30_1952.md
+- Archive run summary: outputs/archive/2026-12-01/run_summary_us_open_2026-12-01_0402.md
 
 ## Data Summary
-- Top headlines included: 4
+- Top headlines included: 2
 - Key tickers included: 4
 - Macro events included: 0
-- Approximate briefing line count: 57
+- Approximate briefing line count: 46
 
 ## Quality Checks
 - Briefing file exists: OK
@@ -38,14 +38,14 @@ Overall status: Success
 - Key tickers section exists: OK
 - Macro watch section exists: OK
 - Next watch points section exists: OK
-- At least 3 market themes: OK
+- At least 3 market themes: WARNING
 - At least 3 key tickers: OK
 - At least 1 macro event: OK
 - Email preview exists: OK
 - Run summary exists: OK
 
 ## Warnings
-- None
+- WARNING: fewer than 3 market themes found
 
 ## Notes
 Generated automatically. Not a trade recommendation.
