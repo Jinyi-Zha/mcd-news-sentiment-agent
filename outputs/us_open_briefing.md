@@ -1,57 +1,57 @@
-MCD Capital — Equities Briefing | US Open | 2026-12-12 06:39 GMT
+MCD Capital — Equities Briefing | US Open | 2026-12-15 10:55 GMT
 
 EXECUTIVE SUMMARY
-- Tesla / FSD / deliveries / robotaxi remains in focus: 4 sources / 5 headlines. Autonomy and deliveries keep high-beta EV sentiment in focus.
-- Alphabet / Google / YouTube remains in focus: 3 sources / 8 headlines. Search, YouTube and AI coverage keep communication services in focus.
-- IPO / M&A / deal remains in focus: 3 sources / 3 headlines. Deal flow may influence risk appetite and single-stock catalysts.
+- Microsoft / OpenAI / Azure remains in focus: 8 sources / 15 headlines. AI and cloud narratives keep mega-cap tech in focus.
+- Nvidia / AI chip / Blackwell / semiconductor remains in focus: 7 sources / 18 headlines. Chip coverage could affect semiconductor leadership.
+- Amazon / AWS remains in focus: 5 sources / 12 headlines. AWS headlines keep AI infrastructure spending in focus.
 
 TOP MARKET THEMES
-1. Theme: Tesla / FSD / deliveries / robotaxi
-   Tickers: TSLA
-   Evidence: 4 sources / 5 headlines
-   Rep: Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’
-   Relevance: Autonomy and deliveries keep high-beta EV sentiment in focus.
-2. Theme: Alphabet / Google / YouTube
-   Tickers: GOOGL
-   Evidence: 3 sources / 8 headlines
-   Rep: Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks
-   Relevance: Search, YouTube and AI coverage keep communication services in focus.
-3. Theme: IPO / M&A / deal
-   Tickers: MSFT; TSLA
-   Evidence: 3 sources / 3 headlines
-   Rep: A Nvidia-backed firm's stalled $1.65B deal to save a data center site
+1. Theme: Microsoft / OpenAI / Azure
+   Tickers: MSFT
+   Evidence: 8 sources / 15 headlines
+   Rep: Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.
+   Relevance: AI and cloud narratives keep mega-cap tech in focus.
+2. Theme: Nvidia / AI chip / Blackwell / semiconductor
+   Tickers: NVDA
+   Evidence: 7 sources / 18 headlines
+   Rep: Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund
+   Relevance: Chip coverage could affect semiconductor leadership.
+3. Theme: Amazon / AWS
+   Tickers: AMZN
+   Evidence: 5 sources / 12 headlines
+   Rep: Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says
+   Relevance: AWS headlines keep AI infrastructure spending in focus.
+4. Theme: IPO / M&A / deal
+   Tickers: AMZN; GOOGL; META
+   Evidence: 5 sources / 9 headlines
+   Rep: SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal
    Relevance: Deal flow may influence risk appetite and single-stock catalysts.
-4. Theme: Meta / Facebook / Instagram / WhatsApp
-   Tickers: META
-   Evidence: 2 sources / 3 headlines
-   Rep: Is Google's Pain Meta's Gain?
-   Relevance: Social platforms keep digital advertising exposure in focus.
 
 KEY TICKERS TO WATCH
-1. GOOGL — Alphabet / Google / YouTube
-   Evidence: 8 inferred mentions / Yahoo feed 5
-   Why it matters: Search, YouTube and AI-platform coverage remain in focus.
-   Watch next: search, YouTube and AI platform headlines.
-2. AMZN — Amazon / AWS
-   Evidence: 6 inferred mentions / Yahoo feed 6
-   Why it matters: AWS and cloud infrastructure spending remain key AI investment signals.
-   Watch next: AWS, cloud capex and AI infrastructure headlines.
-3. NVDA — Nvidia / AI chip / Blackwell
-   Evidence: 6 inferred mentions / Yahoo feed 0
+1. NVDA — Nvidia / AI chip / Blackwell
+   Evidence: 18 inferred mentions / Yahoo feed 8
    Why it matters: AI chips and data-centre demand remain central to semiconductor leadership.
    Watch next: chip demand, Blackwell and AI infrastructure headlines.
-4. MSFT — Microsoft / OpenAI / Azure
-   Evidence: 5 inferred mentions / Yahoo feed 5
+2. MSFT — Microsoft / OpenAI / Azure
+   Evidence: 15 inferred mentions / Yahoo feed 7
    Why it matters: AI capex and platform spending narratives remain in focus.
    Watch next: OpenAI, Azure and mega-cap tech leadership headlines.
+3. AMZN — Amazon / AWS
+   Evidence: 12 inferred mentions / Yahoo feed 8
+   Why it matters: AWS and cloud infrastructure spending remain key AI investment signals.
+   Watch next: AWS, cloud capex and AI infrastructure headlines.
+4. GOOGL — Alphabet / Google / YouTube
+   Evidence: 6 inferred mentions / Yahoo feed 10
+   Why it matters: Search, YouTube and AI-platform coverage remain in focus.
+   Watch next: search, YouTube and AI platform headlines.
 
 MACRO WATCH
 No major macro events in the v1 manual calendar.
 High-importance events may affect index futures, rates, FX, and sector leadership.
 
 NEXT WATCH POINTS
-- Top theme: watch whether Tesla / FSD / deliveries / robotaxi broadens or fades.
-- Key tickers: watch follow-through in GOOGL, AMZN, NVDA.
+- Top theme: watch whether Microsoft / OpenAI / Azure broadens or fades.
+- Key tickers: watch follow-through in NVDA, MSFT, AMZN.
 - Macro: light calendar; equity themes may drive the session.
 
 Generated automatically. Not a trade recommendation.
