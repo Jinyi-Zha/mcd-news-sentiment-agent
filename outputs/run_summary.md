@@ -1,8 +1,8 @@
 # MCD News & Sentiment Agent — Run Summary
 
 Project name: MCD News & Sentiment Agent
-Run type: us_open
-Run time: 2026-12-16 21:52 GMT
+Run type: us_close
+Run time: 2026-12-17 01:21 GMT
 Overall status: Success
 
 ## Pipeline Stages
@@ -18,11 +18,11 @@ Overall status: Success
 - email_dry_run
 
 ## Pipeline Outputs
-- Briefing: outputs/us_open_briefing.md
-- Archive briefing: outputs/archive/2026-12-16/us_open_briefing_2026-12-16_2152.md
-- Email preview: outputs/email_preview/us_open_email.md
+- Briefing: outputs/us_close_briefing.md
+- Archive briefing: outputs/archive/2026-12-17/us_close_briefing_2026-12-17_0121.md
+- Email preview: outputs/email_preview/us_close_email.md
 - Run summary: outputs/run_summary.md
-- Archive run summary: outputs/archive/2026-12-16/run_summary_us_open_2026-12-16_2152.md
+- Archive run summary: outputs/archive/2026-12-17/run_summary_us_close_2026-12-17_0121.md
 
 ## Data Summary
 - Top headlines included: 4
